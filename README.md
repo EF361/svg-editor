@@ -105,4 +105,4 @@ This project is licensed under the **MIT License**. See the `LICENSE` file for d
 ---
 
 ## About
-Developed by **Alicia Goh (EF361)**, this SVG editor demonstrates expertise in Python development, secure XML handling, and end-to-end software testing. Contributions and feedback are warmly welcomed!
+Developed by **Jiro (EF361)**, this SVG editor demonstrates expertise in Python development, secure XML handling, and end-to-end software testing. Contributions and feedback are warmly welcomed!
